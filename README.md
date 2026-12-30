@@ -1,6 +1,6 @@
 # Serious Skating: playtest demo
 
-**[Download the demo for Windows](https://github.com/crashlando/serious-skating-demo/releases/latest/download/SeriousSkating-demo-windows.zip)** (76 MB)
+**[Download the demo for Windows](https://github.com/crashlando/serious-skating-demo/releases/latest/download/SeriousSkating-demo-windows.zip)**
 
 ```text
 START
@@ -9,7 +9,8 @@ START
   3. Run SeriousSkating.exe.
      Windows may say "Windows protected your PC", because the demo is not signed.
      If it came straight from the person who asked you to test: More info > Run anyway.
-  To quit: Alt + F4.
+  Pick SKATE on the title menu, choose a skater, and go.
+  To quit: Exit to desktop, on the title menu or in the options.
 
 FIRST FIVE MINUTES (controller)
   Hold A              skate. Tap A or X to push with one foot
@@ -22,7 +23,7 @@ FIRST FIVE MINUTES (controller)
   Hold LB + right stick, in a glide     pose. Up, right, down, left
   D-pad down          switch skater
   Y                   the full trick list
-  Menu                options: volumes, songs, lessons, blood on or off
+  Menu                options: volumes, songs, skater, main menu, exit
   View                reset if you get stuck
   D-pad up            LESSONS. 21 short ones, one move at a time. START HERE
 
